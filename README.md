@@ -21,7 +21,7 @@ flowchart LR
 
 | # | Projeto | Domínio | Fonte | Destaques | Status |
 |---|---|---|---|---|---|
-| 01 | [Comercial / E-commerce](docs/01-comercial-olist) | Vendas | Olist (Kaggle) | Esquema estrela, RFM, coorte, logística × satisfação | 🚧 Em andamento |
+| 01 | [Comercial / E-commerce](01-comercial-olist) | Vendas | Olist (Kaggle) | Esquema estrela, RFM, coorte, logística × satisfação | 🚧 Em andamento |
 | 02 | Painel Macroeconômico | Finanças | API do Banco Central (SGS) | Pipeline via API, carga incremental, inteligência de tempo | ⏳ Planejado |
 | 03 | Mercado de Trabalho | RH | Novo CAGED | PySpark, grande volume | ⏳ Planejado |
 | 04 | Clima do Brasil | Meteorologia | Open-Meteo e INMET | Pipeline diário, anomalias climáticas | ⏳ Planejado |
@@ -33,12 +33,21 @@ flowchart LR
 
 ## 📂 Estrutura do repositório
 
+Cada projeto fica em sua própria pasta, versionada em Git:
+
 ```
-├── fabric/   # itens sincronizados pela integração Git do Fabric (notebooks, lakehouse, modelos, relatórios)
-└── docs/     # documentação, prints e diagramas de cada projeto
+├── 01-comercial-olist/
+│   ├── README.md        # problema de negócio, arquitetura e insights
+│   ├── notebooks/       # notebooks PySpark (.ipynb) do Microsoft Fabric
+│   ├── powerbi/         # projeto Power BI (.pbip) com modelo em TMDL
+│   └── imagens/         # prints e diagramas do relatório
+├── 02-macro-bcb/        # planejado
+├── 03-caged/            # planejado
+├── 04-clima-brasil/     # planejado
+└── 05-geografia-ibge/   # planejado
 ```
 
-> O código do modelo semântico está em formato **TMDL**, então as medidas DAX podem ser lidas direto no GitHub.
+> **Versionamento:** o modelo semântico e o relatório são salvos no Power BI Desktop em formato **PBIP + TMDL** (texto puro, permitindo revisar medidas DAX direto no GitHub). Os notebooks do Fabric são exportados em `.ipynb` na pasta `notebooks/`. Os dados brutos ficam apenas no Lakehouse (ignorados pelo `.gitignore`).
 
 ---
 
