@@ -36,6 +36,7 @@ flowchart LR
 Cada projeto fica em sua própria pasta, versionada em Git:
 
 ```
+├── template/            # identidade visual oficial (temas .json + backgrounds 16:9)
 ├── 01-comercial-olist/
 │   ├── README.md        # problema de negócio, arquitetura e insights
 │   ├── notebooks/       # notebooks PySpark (.ipynb) do Microsoft Fabric
