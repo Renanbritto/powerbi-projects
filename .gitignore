@@ -1,0 +1,18 @@
+# Power BI Project (PBIP) - arquivos locais / cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix.bak
+
+# Dados brutos (ficam no Lakehouse, não no Git)
+data/
+*.csv
+*.zip
+*.parquet
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
